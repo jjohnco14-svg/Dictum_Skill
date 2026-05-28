@@ -1,0 +1,16 @@
+{
+  "name": "create-dictum-skill",
+  "version": "1.0.0",
+  "description": "Install the Dictum skill into your Claude Code project",
+  "bin": {
+    "create-dictum-skill": "./bin/init.js"
+  },
+  "scripts": {
+    "test": "node bin/init.js --dry-run"
+  },
+  "keywords": ["dictum", "claude-code", "skill", "transpiler", "natural-language"],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=16"
+  }
+}
